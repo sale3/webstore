@@ -3,7 +3,16 @@ find_package(GTest REQUIRED)
 add_executable(order_system_tests
     SanityTest.cpp
     ProductInitialTest.cpp
+    ProductTest.cpp
+    CartTest.cpp
     DiscountCalculatorTest.cpp
+    InventoryServiceTest.cpp
+    PaymentServiceTest.cpp
+    NotificationServiceTest.cpp
+    LoggerTest.cpp
+    OrderServiceWithoutMocksTest.cpp
+    DiscountCalculatorTest.cpp
+    OrderServiceMockTest.cpp
 )
 
 target_include_directories(
